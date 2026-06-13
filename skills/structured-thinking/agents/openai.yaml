@@ -1,0 +1,4 @@
+interface:
+  display_name: "结构化思考"
+  short_description: "用结构思考力整理技术方案、问题分析、汇报复盘和会议材料。"
+  default_prompt: "用结构化思考帮我整理这份内容。"
